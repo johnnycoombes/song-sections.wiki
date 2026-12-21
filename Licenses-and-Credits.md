@@ -22,8 +22,9 @@ The notices are in [`licenses/`](https://github.com/johnnycoombes/song-sections/
 | fft.js | `fft.js.txt` | MIT |
 | ONNX Runtime (`onnxruntime-node` 1.31.1) | `onnxruntime.txt`, `onnxruntime-ThirdPartyNotices.txt` | MIT |
 | rbox-js | `rbox-GPL-3.0.txt` | GPL-3.0 |
+| FFmpeg via `ffmpeg-static` (Windows x64: gyan.dev 6.1.1 essentials build) | `ffmpeg-static.txt` | GPL v3 (`ffmpeg-static` package: GPL-3.0-or-later) |
 
-The README also lists Electron and FFmpeg among the components the desktop build builds on. The bundled FFmpeg comes from the `ffmpeg-static` package.
+The README also lists Electron among the components the desktop build builds on. The packaged Windows app's copyright line reads: *Copyright (c) 2026 Matt Jackson - Surreal Machines. Standalone Windows builds licensed under GPL-3.0-only.*
 
 The Ableton Extensions SDK and CLI in `vendor/` are Ableton's, under Ableton's own licence, and aren't part of this repository.
 
